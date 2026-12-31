@@ -36,9 +36,9 @@ The goal of these projects is to take the most common complaints of a game and s
   when a row gets crowded) and SHOW FPS.
 
 **The Link screen**
-- **A map that follows you (MAP):** the place you're in, drawn from the game's own level data, with a white box round what the
-  game's screen shows and a blinking dot for Shantae. Tap the map to switch between x1, x2 and ALL, and drag it to look
-  around.
+- **A map that follows you (MAP):** the place you're in, drawn from the game's own level data, with a white box round what a
+  Game Boy's screen would show and a blinking dot for Shantae. Tap the map to switch between x1, x2 and ALL, and drag it to
+  look around.
 
   ![The map follows Shantae into the next area, and a tap doubles its size](gifs/02-a-map-that-follows-you.gif)
 
