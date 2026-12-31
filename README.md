@@ -378,12 +378,4 @@ bash native/ctr/cia/build_cia.sh                      # -> out/ctr/Shantae Dual 
 endorsed by WayForward or Capcom.
 
 ## RAM / ROM used (Shantae USA)
-`C39D` game state (2 playing, 5 dialogue, 0 title and menus), `CBFD` map, `C3E9` time of day (+4 a frame, night from
-`8000`), `CB43` / `CB45` Shantae X / Y, `C9FB` / `C9FD` camera, `CA70` 12 item counts, `CA7D` gems, `CA7F` lives,
-`CA80` / `CA82` hearts / heart containers (4 units each), `CA84` equipped item, `CA8A` / `CA8B` squids / fireflies,
-`CB38` / `CB39` stones / talismans, `CB3A-3B` dances, object nodes in WRAM bank 3 at `D000 + n * 7E` (`+2` script,
-`+34` X, `+37` Y), a boss's health in its own node (`+64` in the Tinker ship's and the Golem's).
-ROM (file offsets and bank:address): font `0x3964A3` (LZSS), the level data through the room's screen table
-(`C9F9` / `C9FA`), object types `0A:4000`, signpost text `0xA5FE0`, the spawn window `01:506A` (widened by WIDE VIEW),
-the sprite list `00:1DC6` and the scroll commit `00:0A57` (read by WIDE VIEW).
 Everything the apps read, and how each address was found: [SHANTAE-RAM.md](SHANTAE-RAM.md).
