@@ -26,7 +26,7 @@ The goal of these projects is to take the most common complaints of a game and s
   256 Game Boy pixels across instead of 160. The enemies, rocks and gates out there are drawn too, and the enemies are already
   awake, so you see what's coming before you run into it. On at first.
 
-  <!-- GIF 01 goes here: gifs/01-wide-view-on-and-off.gif -->
+  ![A run through the forest in widescreen, with WIDE VIEW switched off and on again](gifs/01-wide-view-on-and-off.gif)
 
 - **Borders from the game (16:9 BORDERS):** the title, the menus and rooms of a single screen keep the Game Boy's shape. There
   the sides are tiled from what's on screen, so they change with the area, and with day and night.
@@ -40,52 +40,52 @@ The goal of these projects is to take the most common complaints of a game and s
   game's screen shows and a blinking dot for Shantae. Tap the map to switch between x1, x2 and ALL, and drag it to look
   around.
 
-  <!-- GIF 02 goes here: gifs/02-a-map-that-follows-you.gif -->
+  ![The map follows Shantae into the next area, and a tap doubles its size](gifs/02-a-map-that-follows-you.gif)
 
 - **What's left to collect:** heart holders, fireflies, baby squids and talismans are marked on the map, and go grey once you
   have them. The heart button beside the map counts what's left here.
 
-  <!-- GIF 03 goes here: gifs/03-whats-left-to-collect.gif -->
+  ![Shantae takes a heart holder: its mark on the map goes grey and the count drops](gifs/03-whats-left-to-collect.gif)
 
 - **Every door and way out:** more buttons beside the map say where this place leads, what's behind each of a town's doors,
   how a cave's rooms fit together, and what lies west and east of each signpost.
 
-  <!-- GIF 04 goes here: gifs/04-every-door-and-way-out.gif -->
+  ![A town's doors listed by name, then where the town leads](gifs/04-every-door-and-way-out.gif)
 
 - **Dusk and dawn:** next to the place's name is the time until dusk or dawn. Tap it for what the night brings: enemies with
   double health, fireflies, and where the Zombie Caravan is.
 
-  <!-- GIF 05 goes here: gifs/05-dusk-falls-on-both-screens.gif -->
+  ![Night falls in the game and on the map, and a tap on the timer says what it brings](gifs/05-dusk-falls-on-both-screens.gif)
 
 - **Every boss has a bar:** in a boss fight, MAP shows the boss's health instead of the map. The other tabs keep a small bar.
 
-  <!-- GIF 06 goes here: gifs/06-every-boss-has-a-bar.gif -->
+  ![A boss's health drops on the Link screen with every hit](gifs/06-every-boss-has-a-bar.gif)
 
 - **Tap an item to equip it (SHANTAE):** all twelve items and how many you have. Tap one to equip it without opening the
   game's menu. Your hearts, gems, stones and talismans are here too, and Shantae in the Fighter's Gear you've bought.
 
-  <!-- GIF 07 goes here: gifs/07-tap-an-item-to-equip-it.gif -->
+  ![A tap equips the Large Vial, another the Flash Bolt, and Shantae uses them](gifs/07-tap-an-item-to-equip-it.gif)
 
 - **A shop helper:** in a shop, the item under the cursor with its price, how many you have and its whole description. In red,
   what the game doesn't tell you: how many more gems you need, that no more will fit, or that you already have that piece of
   gear.
 
-  <!-- GIF 08 goes here: gifs/08-the-shop-helper.gif -->
+  ![The cursor moves down a shop's list, and the Link screen shows each item with its price and warnings](gifs/08-the-shop-helper.gif)
 
 - **Tap a dance and she dances it (DANCES):** press Select and the list of dances opens by itself, with the buttons for each
   one. Tap one you've learned, and Shantae performs it on the beat.
 
-  <!-- GIF 09 goes here: gifs/09-tap-a-dance-she-dances-it.gif -->
+  ![A tap on MONKEY, and Shantae dances it and turns into the monkey](gifs/09-tap-a-dance-she-dances-it.gif)
 
 - **Meet them, light them up (PROGRESS > MONSTERS):** fifty enemies, each lit up the first time you meet it. Tap one you
   haven't met for where to look.
 
-  <!-- GIF 10 goes here: gifs/10-meet-them-light-them-up.gif -->
+  ![Two enemies light up in the list as Shantae meets them, and one she hasn't met says where to look](gifs/10-meet-them-light-them-up.gif)
 
 - **A hint for the next step (PROGRESS > STORY):** which of the story's nine steps you're on, and a hint for it that stays
   hidden until you tap.
 
-  <!-- GIF 11 goes here: gifs/11-a-hint-for-the-next-step.gif -->
+  ![Step 7 of the story's 9, and its hint shown with a tap](gifs/11-a-hint-for-the-next-step.gif)
 
 - **How far you are (PROGRESS > ITEMS and STATS):** how much of the game is complete, hints for the treasure you're missing,
   and numbers such as your play time and the gems you've earned.
@@ -96,12 +96,12 @@ The goal of these projects is to take the most common complaints of a game and s
 - **One screen (LAYOUT: SINGLE SCREEN):** the game fills the screen, and the Link slides in over it when you tap the arrow at
   the right edge or press L1. The game keeps running, and your buttons still play it.
 
-  <!-- GIF 12 goes here: gifs/12-two-screens-or-one.gif -->
+  ![The Link screen slides in over the game with a tap on the arrow, and away again](gifs/12-two-screens-or-one.gif)
 
 - **Save states (SAVE STATES):** four slots, each with a picture and the date, in the pause menu, the launcher and the Link
   screen. There's a quick save too, and CONTINUE goes back to where you left off.
 
-  <!-- GIF 13 goes here: gifs/13-save-states-with-pictures.gif -->
+  ![A new save fills the empty slot, and a second tap on LOAD brings back yesterday's](gifs/13-save-states-with-pictures.gif)
 
 - **Rewind (REWIND):** hold L3 and X to go back in time. The game's own save is never undone.
 - **Fast forward:** R1, or FF on the Link screen: three times the speed, no sound.
@@ -118,12 +118,12 @@ The goal of these projects is to take the most common complaints of a game and s
 - **RetroAchievements (softcore):** unlocks show as cards over the game, and ACHIEVEMENTS lists the whole set. Off until you
   turn it on.
 
-  <!-- GIF 14 goes here: gifs/14-retroachievements-built-in.gif -->
+  ![An achievement's card comes up over the game, then the list of the whole set](gifs/14-retroachievements-built-in.gif)
 
 - **Sign your ending:** while the credits roll, a card shows your play time, how much you completed, what you found and the
   date. TAP TO SIGN opens a field that fills the screen, and SIGNED CARDS keeps the cards you've signed.
 
-  <!-- GIF 15 goes here: gifs/15-sign-your-ending.gif -->
+  ![A tap opens the signing field, and the ending card comes back signed](gifs/15-sign-your-ending.gif)
 
 - **Made from your ROM:** the letters, frames, icons, enemies and Shantae herself are read from your own ROM, and the launcher
   plays the title theme recorded from it.
